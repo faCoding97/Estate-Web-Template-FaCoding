@@ -95,9 +95,9 @@ export default function CarouselClient({
                   {s.eyebrow ? (
                     <p className="text-sm mb-2 opacity-90">{s.eyebrow}</p>
                   ) : null}
-                  <h1 className="text-3xl sm:text-5xl font-bold max-w-2xl">
+                  <h2 className="text-3xl sm:text-5xl font-bold max-w-2xl">
                     {s.title}
-                  </h1>
+                  </h2>
                   {s.description ? (
                     <p className="mt-3 max-w-xl opacity-90">{s.description}</p>
                   ) : null}

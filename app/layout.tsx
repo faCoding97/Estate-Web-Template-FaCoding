@@ -3,33 +3,13 @@ import "./globals.css";
 import Header from "../components/layout/Header.client";
 import Footer from "../components/layout/Footer";
 import site from "../data/site.json";
+import { pageMetadata } from "../lib/seo";
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://Estate.elixflare.com"),
-  title: {
-    default: `${site.org.brandName} — Port Elizabeth Real Estate`,
-    template: `%s — ${site.org.brandName}`
-  },
-  description: "Real-estate sales and rentals across Gqeberha (Port Elizabeth): Summerstrand, Walmer, Humewood, Mill Park and more.",
-  alternates: {
-    canonical: "/"
-  },
-  openGraph: {
-    title: `${site.org.brandName} — Port Elizabeth Real Estate`,
-    description: "Sales and rentals in Gqeberha (Port Elizabeth).",
-    url: "https://Estate.elixflare.com",
-    siteName: site.org.brandName,
-    images: [{ url: "/og-image.png", width: 1200, height: 630 }],
-    locale: "en_ZA",
-    type: "website"
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: `${site.org.brandName} — Port Elizabeth Real Estate`,
-    description: "Sales and rentals in Gqeberha (Port Elizabeth).",
-    images: ["/og-image.png"]
-  }
-};
+export const metadata: Metadata = pageMetadata(
+  "Real Estate Website Demo | ElixCode",
+  "Explore ElixCode's real estate website demo with sample property listings, image carousels and contact layouts for South African property businesses.",
+  "/"
+);
 
 export const viewport: Viewport = {
   themeColor: site.theme.brand,
@@ -49,6 +29,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang={site.locale} dir={site.dir}>
       <body style={bodyStyle as any} className="min-h-screen antialiased">
         <Header />
+        <aside aria-label="Website demo information" className="border-b border-black/5 bg-white px-4 py-3 text-sm">
+          <div className="mx-auto max-w-[--container]">
+            <strong>Website demo by ElixCode.</strong>{" "}
+            Listings, prices, agency details and testimonials are illustrative; properties are not offered for sale or rent here.{" "}
+            <a className="underline font-medium" href="https://elixcode.com/quote?service=website-design">Request a website like this.</a>
+          </div>
+        </aside>
         <main>{children}</main>
         <Footer />
       </body>

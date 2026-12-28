@@ -44,7 +44,7 @@ export default function Page() {
       <section aria-labelledby="testimonials-heading" className="anchor-section py-[--sectionY] bg-white/70">
         <div className="mx-auto max-w-[--container] px-4">
           <div className="section-panel">
-            <h2 id="testimonials-heading" className="section-title">What Clients Say</h2>
+            <h2 id="testimonials-heading" className="section-title">Sample testimonial layout</h2>
             <div className="section-divider" />
             <div className="mt-6"><Testimonials /></div>
           </div>
@@ -64,7 +64,7 @@ export default function Page() {
       <section id="contact" aria-labelledby="contact-heading" className="anchor-section py-[--sectionY] bg-white/70">
         <div className="mx-auto max-w-[--container] px-4">
           <div className="section-panel">
-            <h2 id="contact-heading" className="section-title">Book a Viewing</h2>
+            <h2 id="contact-heading" className="section-title">Build a property website</h2>
             <div className="section-divider" />
             <div className="mt-6"><CTA /></div>
           </div>

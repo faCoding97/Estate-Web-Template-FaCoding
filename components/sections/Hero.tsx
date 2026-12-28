@@ -7,6 +7,7 @@ export default function Hero() {
   return (
     <section className="py-4">
       <div className="mx-auto max-w-[--container] px-4">
+        <h1 className="mb-4 text-2xl sm:text-3xl font-semibold">Real estate website demo by ElixCode</h1>
         <div className="section-panel p-4">
           <CarouselClient
             slides={site.hero.slides}

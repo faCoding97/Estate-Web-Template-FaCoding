@@ -1,5 +1,12 @@
 import site from "../../data/site.json";
 import { cn, formatCurrencyZAR } from "../../lib/utils";
+import { pageMetadata } from "../../lib/seo";
+
+export const metadata = pageMetadata(
+  "Sample Property Listings | ElixCode Real Estate Demo",
+  "Browse illustrative property cards in ElixCode's real estate website demo. Explore sample sales and rental layouts, then request a website for your business.",
+  "/listings"
+);
 
 export const dynamic = "force-static";
 
@@ -47,10 +54,10 @@ export default function ListingsPage() {
         <div className="section-panel mb-8">
           <header>
             <h1 className="text-3xl sm:text-4xl font-semibold mb-2">
-              All Listings
+              Sample property listings
             </h1>
             <p className="text-gray-600">
-              Browse sales and rentals across Gqeberha (Port Elizabeth).
+              Explore sample sales and rental cards for Gqeberha (Port Elizabeth). These are illustrative listings, not available properties.
             </p>
             <div className="section-divider" />
           </header>
@@ -63,9 +70,7 @@ export default function ListingsPage() {
           </div>
         </div>
         <p className="text-xs text-gray-500 mt-8">
-          Disclaimer: Prices, availability and details are subject to change
-          without notice. Images may be illustrative. This is not legal or
-          financial advice.
+          Demonstration content only. Property details, prices and images illustrate the website layout; no property viewings or transactions are offered here.
         </p>
       </div>
     </div>

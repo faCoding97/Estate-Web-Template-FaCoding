@@ -6,9 +6,9 @@ export default function Footer() {
       <div className="mx-auto max-w-[--container] px-4 py-10 grid gap-6 sm:grid-cols-2">
         <div>
           <h3 className="font-semibold text-lg">{site.org.brandName}</h3>
-          <p className="text-sm text-gray-600 mt-2">Serving Gqeberha (Port Elizabeth) and surrounds.</p>
+          <p className="text-sm text-gray-600 mt-2">An illustrative real estate website concept by ElixCode.</p>
           <p className="text-xs text-gray-500 mt-4">
-            Disclaimer: Prices, availability and details are subject to change without notice. Images may be illustrative. This is not legal or financial advice.
+            Listings, prices, agency details and testimonials are demonstration content. Contact ElixCode to discuss website development.
           </p>
         </div>
         <div className="flex items-center justify-end">

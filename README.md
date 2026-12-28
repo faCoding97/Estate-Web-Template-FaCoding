@@ -1,6 +1,6 @@
-# Estate.elixflare.com — Real‑Estate Brochure (Next.js 14 + Tailwind + TS)
+# estate.elixcode.com — Real‑Estate Website Demo (Next.js 14 + Tailwind + TS)
 
-**Frontend‑only** brochure for a Port Elizabeth (Gqeberha) real‑estate agency. Uses **Next.js 14 (App Router)**, **React 18**, **Tailwind 3**, **TypeScript**, and a single `data/site.json` as the source of truth for theme, copy and listings.
+**Frontend‑only** ElixCode demonstration of a Port Elizabeth (Gqeberha) real‑estate agency website. Listings, prices, agency claims and testimonials are illustrative. Project enquiries go to ElixCode; this demo does not offer properties or arrange viewings. Uses **Next.js 14 (App Router)**, **React 18**, **Tailwind 3**, **TypeScript**, and a single `data/site.json` as the source of truth for theme, copy and listings.
 
 > **Note on versions**: We pin Next.js to `14.2.10`. You may see a **"Next.js outdated"** warning at build time — this is expected and can be **ignored**.
 
@@ -63,7 +63,8 @@ Edit everything in `data/site.json`:
 - `MapEmbed.client.tsx` is implemented exactly per spec. CSS for responsive `iframe` in `globals.css`.
 
 ### SEO & Essentials
-- `metadataBase` is `https://Estate.elixflare.com`.
+- `metadataBase` and per-page canonical/social URLs use `https://estate.elixcode.com` from `site.org.domain`.
+- The homepage has one stable H1; carousel captions use H2 headings.
 - `robots.ts` and `sitemap.ts` include `/` and `/listings` (and optional `/about`).
 - `manifest.json` pulls theme color from `site.theme.brand`.
 - `public/favicon.ico` **exists** and is referenced.

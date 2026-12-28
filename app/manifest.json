@@ -1,6 +1,6 @@
 {
-  "name": "Estate.elixflare.com",
-  "short_name": "Estate Elixflare",
+  "name": "ElixCode Real Estate Website Demo",
+  "short_name": "Estate Demo",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
